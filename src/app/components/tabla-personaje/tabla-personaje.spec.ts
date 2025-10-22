@@ -1,18 +1,18 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { TablaUsuario } from './tabla-usuario';
+import { TablaPersonaje } from './tabla-personaje';
 
-describe('TablaUsuario', () => {
-  let component: TablaUsuario;
-  let fixture: ComponentFixture<TablaUsuario>;
+describe('TablaPersonaje', () => {
+  let component: TablaPersonaje;
+  let fixture: ComponentFixture<TablaPersonaje>;
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [TablaUsuario]
+      imports: [TablaPersonaje]
     })
     .compileComponents();
 
-    fixture = TestBed.createComponent(TablaUsuario);
+    fixture = TestBed.createComponent(TablaPersonaje);
     component = fixture.componentInstance;
     fixture.detectChanges();
   });

@@ -1,0 +1,29 @@
+<h1>Lista</h1>
+
+<div class="relative overflow-x-auto">
+  <table class="w-full text-sm text-left text-gray-500 dark:text-gray-400">
+    <thead class="text-xs text-gray-700 uppercase bg-gray-50 dark:bg-gray-700 dark:text-gray-400">
+      <tr>
+        <th scope="col" class="px-6 py-3">Nombre</th>
+        <th scope="col" class="px-6 py-3">Género</th>
+        <th scope="col" class="px-6 py-3">Estado</th>
+        <th scope="col" class="px-6 py-3">Especie</th>
+        <th scope="col" class="px-6 py-3">Imagen</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      @for (personaje of personaje; track $index) {
+        <tr class="bg-white border-b dark:bg-gray-800 dark:border-gray-700">
+          <th scope="row" class="px-6 py-4 font-medium text-gray-900 whitespace-nowrap dark:text-white">
+            {{ personaje.name }}
+          </th>
+          <td class="px-6 py-4">{{ personaje.gender }}</td>
+          <td class="px-6 py-4">{{ personaje.status }}</td>
+          <td class="px-6 py-4">{{ personaje.species }}</td>
+          <img [src]="personaje.image" alt="Imagen de {{ personaje.name }}" class="w-auto h-10">
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

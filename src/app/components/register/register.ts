@@ -1,6 +1,7 @@
 import { Component } from '@angular/core';
 import { Usuario } from '../../services/usuario';
 import { FormsModule } from '@angular/forms';
+import { Route, Router } from '@angular/router';
 
 @Component({
   selector: 'app-register',
@@ -10,6 +11,7 @@ import { FormsModule } from '@angular/forms';
 })
 export class Register {
 
+  //constructor de primera con el servicio
 constructor(private usuarioServicio:Usuario){}
 
 nombre:string='';
@@ -23,8 +25,7 @@ guardarUsuario(formulario:any){
     window.location.reload();
   }
 )
-
-
 }
+
 
 }
